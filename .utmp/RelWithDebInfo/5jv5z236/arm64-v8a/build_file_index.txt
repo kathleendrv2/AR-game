@@ -1,0 +1,2 @@
+C:\Utesa\VideoJuegos\AR-game2\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Utesa\VideoJuegos\AR-game2\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

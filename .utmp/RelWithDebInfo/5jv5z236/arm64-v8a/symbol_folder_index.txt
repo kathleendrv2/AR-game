@@ -1,0 +1,1 @@
+C:\Utesa\VideoJuegos\AR-game2\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\5jv5z236\obj\arm64-v8a

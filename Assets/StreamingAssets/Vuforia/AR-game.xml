@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="astronaut_ao" size="1.000000 1.000000" />
+    <ImageTarget name="cancha" size="0.100000 0.078800" />
+  </Tracking>
+</QCARConfig>
